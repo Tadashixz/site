@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Tadashi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: arial, sans-serif;
+            height: 100vh;
+            background-color: #d9d9d9; /* fundo cinza */
+        }
+
+        /* Layout geral */
+        .container {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            grid-template-rows: 250px 1fr;
+            height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        /* Logo */
+        .logo {
+            grid-column: 1 / 2;
+            grid-row: 1 / 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #ccc;
+            background-color: black;
+        }
+
+        .logo img {
+            max-width: 80%;
+            max-height: 80%;
+        }
+
+        /* Barra lateral */
+        .sidebar {
+            grid-column: 1 / 2;
+            grid-row: 2 / 3;
+            border-right: 1px solid #ccc;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .sidebar table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .sidebar td {
+            padding-bottom: 15px;
+        }
+
+        /* Botões personalizados */
+        .sidebar a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            display: block;
+            padding: 12px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+            text-align: center;
+            transition: all 0.2s ease;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+
+        .sidebar a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+            background: linear-gradient(135deg, #2a5cad, #00b5d6);
+        }
+
+        /* Área do vídeo */
+        .video {
+            grid-column: 2 / 3;
+            grid-row: 1 / 2;
+            border-bottom: 1px solid #ccc;
+            background-color: black;
+        }
+
+        .video iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Área central para abrir links */
+        .content {
+            grid-column: 2 / 3;
+            grid-row: 2 / 3;
+            padding: 10px;
+            background-color: #eaeaea;
+        }
+
+        .content iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+        <img src="logo.png" alt="Logo">
+    </div>
+    <!-- Barra lateral com links -->
+    <div class="sidebar">
+        <table>
+            <tr>
+                <td><div><a href="https://pt.wikipedia.org" target="conteudo">wikipedia</a></div></td>
+            </tr>
+            <tr>
+                <td><div><a href="https://cbbs.com.br/2025/12/16/circular-86-25-atletas-pre-convocados-para-seletiva-de-selecao-brasileira-de-beisebol-4o-jogos-sul-americanos-da-juventude-2026/" target="conteudo">Site da CBBS</a></div></td>
+            </tr>
+            <tr>
+                <td><div><a href="https://g1.globo.com/" target="conteudo">g1</a></div></td>
+            </tr>
+            <tr>
+                <td><div><a href="https://www.colegioprogresso.g12.br/" target="conteudo">colegio progresso</a></div></td>
+            </tr>
+             <tr>
+                <td><div><a href="https://docs.google.com/forms/d/e/1FAIpQLSdsvnlmsC4R4aw75qRU-LRlU82HWFkUx4JFmnIzOuomXld8aw/viewform?usp=publish-editor" target="conteudo">fale conosco</a></div></td>
+            </tr>
+        </table>
+    </div>
+    <!-- Vídeo no topo -->
+    <div class="video">
+        <iframe 
+            src="vava.mp4"
+            allowfullscreen>
+        </iframe>
+    </div>
+    <!-- Área central onde os links abrem -->
+    <div class="content">
+        <iframe name="conteudo"></iframe>
+    </div>
+
+</div>
+</body>
+</html>
